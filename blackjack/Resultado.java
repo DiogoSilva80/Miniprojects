@@ -1,0 +1,3 @@
+enum Resultado {
+    JOGADOR_GANHA, BANCA_GANHA, EMPATE
+}

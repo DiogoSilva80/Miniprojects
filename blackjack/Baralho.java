@@ -11,6 +11,10 @@ class Baralho{
             }
         }
     }
+    
+    Carta primeiraCarta() {
+        return lista_cartas.get(0);
+    }
 
     void baralhar() {
         Collections.shuffle(lista_cartas);

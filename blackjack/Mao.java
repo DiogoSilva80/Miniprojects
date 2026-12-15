@@ -2,13 +2,11 @@ import java.util.*;
 
 class Mao {
     private ArrayList<Carta> lista_cartas = new ArrayList<>();
+
     int numeroCartas() {
         return lista_cartas.size();
     }
 
-    Carta primeiraCarta() {
-        return lista_cartas.remove(lista_cartas.size() - 1);
-    }
 
     void adicionar(Carta c) {
         lista_cartas.add(c);
